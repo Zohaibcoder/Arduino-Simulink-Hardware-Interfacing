@@ -85,6 +85,8 @@ All three ran in **Monitor and Tune** mode, which uploads the model to the Ardui
 
 **Scope note:** the motor was driven open-loop. The 0.5 s time constant is an assumed first-order model used to illustrate actuator dynamics; it was not identified from measured motor data, and no speed feedback was used in this lab.
 
+https://github.com/user-attachments/assets/7be48f39-f4fe-403f-9022-af441b23634a
+
 ---
 
 ## Experiment 3 — Encoder Angle Measurement (Sensor Input)
@@ -107,6 +109,8 @@ Pins D2 and D3 are the Uno's external interrupt pins, which is why they are used
 ```
 
 **Result:** the Scope showed a sawtooth angle from 0° to 360°. The output advanced in discrete **3.6° steps** (100 counts per revolution), wrapped back to 0° after a full turn, and showed small irregular jumps from **mechanical contact bounce** in the low-cost encoder. This is a direct view of sensor quantization and the need for signal conditioning.
+
+https://github.com/user-attachments/assets/36e6022b-6423-4531-a6d8-b6e68b2a8bc6
 
 ---
 
